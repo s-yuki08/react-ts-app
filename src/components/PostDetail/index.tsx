@@ -3,9 +3,18 @@ import { useState, useEffect } from 'react'
 import classes from './PostDetail.module.css'
 import Category from '../Category'
 
+type Post = {
+  id: number
+  thumbnailUrl: string
+  createdAt: string
+  categories: string[]
+  title: string
+  content: string
+}
+
 const PostDetail = () => {
   const { id } = useParams()
-  const [post, setPost] = useState(null)
+  const [post, setPost] = useState<Post | null>(null)
   const [isLoading, setIsLoading] = useState(true)
 
   useEffect(() => {

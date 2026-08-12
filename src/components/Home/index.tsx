@@ -3,8 +3,17 @@ import { useState, useEffect } from 'react';
 import classes from './Home.module.css'
 import Category from '../Category'
 
+type Post = {
+  id: number
+  thumbnailUrl: string
+  createdAt: string
+  categories: string[]
+  title: string
+  content: string
+}
+
 const Home = () => {
-  const [posts, setPosts] = useState([])
+  const [posts, setPosts] = useState<Post[]>([])
   const [isLoading, setIsLoading] = useState(true)
 
   useEffect(() => {

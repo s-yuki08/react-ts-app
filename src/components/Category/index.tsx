@@ -1,7 +1,12 @@
-import classes from './Category.module.css'
+import classes from "./Category.module.css";
+import type { ReactNode } from "react";
 
-const Category = ({ children }) => (
+type CategoryProps = {
+  children: ReactNode;
+};
+
+const Category = ({ children }: CategoryProps) => (
   <span className={classes.category}>{children}</span>
-)
+);
 
-export default Category
+export default Category;

@@ -2,10 +2,11 @@ import { useParams, Link } from 'react-router-dom'
 import { useState, useEffect } from 'react'
 import classes from './PostDetail.module.css'
 import Category from '../Category'
+import type { Post } from '../../types/Post'
 
 const PostDetail = () => {
   const { id } = useParams()
-  const [post, setPost] = useState(null)
+  const [post, setPost] = useState<Post | null>(null)
   const [isLoading, setIsLoading] = useState(true)
 
   useEffect(() => {

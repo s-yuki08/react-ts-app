@@ -2,15 +2,7 @@ import { useParams, Link } from 'react-router-dom'
 import { useState, useEffect } from 'react'
 import classes from './PostDetail.module.css'
 import Category from '../Category'
-
-type Post = {
-  id: number
-  thumbnailUrl: string
-  createdAt: string
-  categories: string[]
-  title: string
-  content: string
-}
+import type { Post } from '../../types/Post'
 
 const PostDetail = () => {
   const { id } = useParams()
